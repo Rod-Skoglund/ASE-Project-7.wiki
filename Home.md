@@ -1,5 +1,7 @@
-Tutorial 7
-Home Page
+# Tutorial 7
+
+## Home Page
+
 Started with the code from the Library Management System provided by the class tutorial. Developed a new Customer Management System Schema, updated the pages to reflect the new schema and eliminated “book” by replacing it with “customer” in the code and the filenames. The following screenshot shows the initial page with some test data included.
  ![image](https://user-images.githubusercontent.com/38664795/66673450-372b2e80-ec26-11e9-80f3-cfc0155df55e.png)
 
