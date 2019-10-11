@@ -5,6 +5,7 @@ Started with the code from the Library Management System provided by the class t
 
 Create Customer Page
 If the user selects the “+” button, they will move to the Create Customer Page. This page will allow the user to create new customer and add it to the DB and the Home Page details. 
+
  ![image](https://user-images.githubusercontent.com/38664795/66673594-840f0500-ec26-11e9-8ea2-1cf9bc0f5767.png)
 
 If the user selects a field but does not enter any info before moving to the next field, the field will change to red font and display a request for the user to enter the data for the field. This shows each field after it was selected without entering any data.
