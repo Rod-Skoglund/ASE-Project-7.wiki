@@ -30,10 +30,11 @@ If the user selects the Edit button on the Customer Details page, they are moved
 ![image](https://user-images.githubusercontent.com/38664795/66674164-dd2b6880-ec27-11e9-9ae4-d53595c34575.png) 
 
 # Contribution
-Lab ID: 3_2
-Dukkipati Sri Sai Nithin Chowdary (Class Id 05)
-•	Design and testing the application. Caught some key issues with meeting some of the key requirements.
-Rod Skoglund (Class Id 23)
-•	Coding and Mongo Atlas (MLab) creation and design.
+
+### Lab ID: 3_2
+### Dukkipati Sri Sai Nithin Chowdary (Class Id 05)
+* Design and testing the application. Caught some key issues with meeting some of the key requirements.
+### Rod Skoglund (Class Id 23)
+* Coding and Mongo Atlas (MLab) creation and design.
 
 
